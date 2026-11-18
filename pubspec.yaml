@@ -1,6 +1,6 @@
 name: just_input_editor
 description: "The Input Actions editor for just_inputs: maps, actions and bindings; keyboard, gamepad and touch views; a live test; and the module that puts it in just_game_engine_editor."
-version: 0.2.0-beta.1
+version: 0.2.1-beta.1
 homepage: https://engine.justunknown.com/
 repository: https://github.com/just-unknown-dev/just-input-editor
 issue_tracker: https://github.com/just-unknown-dev/just-input-editor/issues
@@ -28,7 +28,7 @@ dependencies:
 
   # The editor's module contract this plugs in through. Design-time only:
   # the whole package is, so a game never imports any of it.
-  just_editor_core: ^0.1.0
+  just_editor_core: ^0.2.0
 
   # The component definitions' input action field kinds
   # (`InputDefinitions.isActionKind`): which saved fields name an action,

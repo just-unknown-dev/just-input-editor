@@ -1,3 +1,7 @@
+## 0.2.1-beta.1
+
+Requires just_editor_core ^0.2.0 and, in `just_store.json`, just_game_engine_editor ^0.2.0, so it installs beside the editor 0.2.0. Nothing else changes.
+
 ## 0.2.0-beta.1
 
 The editor is laid out by feature (`asset` → `session` → `editor`), drawn with `just_editor_core`'s kit instead of its own copy of it, and built on what `just_inputs` 0.2.0 now provides: the name rule, the step catalogue, the settings' ranges, and validation that says which step and which setting is wrong. Values the input system cannot run are refused as they are typed, and an asset that still does not run stops the live test instead of throwing every frame.

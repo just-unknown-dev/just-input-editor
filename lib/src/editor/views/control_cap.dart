@@ -140,22 +140,33 @@ class ActionLegend extends StatelessWidget {
       child: Row(
         children: [
           Text('${map?.name ?? ''}:', style: InputEditorTheme.label),
-          for (final a in map?.actions ?? const <InputActionDef>[])
-            Padding(
-              padding: const EdgeInsets.only(left: 10),
+          // However many actions the map has: those that don't fit scroll
+          // rather than overflow, and the hint keeps its place.
+          Expanded(
+            child: SingleChildScrollView(
+              scrollDirection: Axis.horizontal,
               child: Row(
                 children: [
-                  Container(
-                    width: 10,
-                    height: 10,
-                    color: InputEditorTheme.actionColor(session, a.id),
-                  ),
-                  const SizedBox(width: 4),
-                  Text(a.name, style: InputEditorTheme.label),
+                  for (final a in map?.actions ?? const <InputActionDef>[])
+                    Padding(
+                      padding: const EdgeInsets.only(left: 10),
+                      child: Row(
+                        children: [
+                          Container(
+                            width: 10,
+                            height: 10,
+                            color: InputEditorTheme.actionColor(session, a.id),
+                          ),
+                          const SizedBox(width: 4),
+                          Text(a.name, style: InputEditorTheme.label),
+                        ],
+                      ),
+                    ),
                 ],
               ),
             ),
-          const Spacer(),
+          ),
+          const SizedBox(width: 10),
           Text(hint, style: InputEditorTheme.label),
         ],
       ),
