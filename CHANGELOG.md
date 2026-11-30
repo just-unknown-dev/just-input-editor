@@ -1,4 +1,4 @@
-## 0.2.1-beta.1
+## 0.3.0-beta.1
 
 Requires just_editor_core ^0.2.0 and, in `just_store.json`, just_game_engine_editor ^0.2.0, so it installs beside the editor 0.2.0. Nothing else changes.
 
