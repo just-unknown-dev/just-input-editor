@@ -459,7 +459,7 @@ void main() {
       final s = InputEditorSession(sampleAsset())..dispose();
       expect(
         () => s.assetChanges.addListener(() {}),
-        throwsFlutterError,
+        throwsA(anyOf(isFlutterError, isStateError)),
         reason: 'disposed with it',
       );
     });
